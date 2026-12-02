@@ -1,0 +1,52 @@
+.parrafo1 {
+    font-sylle: italic;
+    text-align: right;
+}
+.parrafo2 {
+    text-transform: uppercase;
+    text-decoration: line-through;
+}
+.parrafo3 {
+    font-family: Arial, sans-serif;
+    font-size: 1.2em;
+}
+.parrafo4 {
+    font-weight: bold;
+    text-shadow: 2px 2px 4px green;
+}
+.caja {
+    width: 400px;
+    height: 200px;
+    border-radius: 12px;
+    padding: 10px;
+}
+.caja1 {background-color: yellow;}
+.caja2 {background-color: lightblue;}
+.caja3 {background-color: lightpink;}
+
+.c1 {
+    width: 100px;
+    height: 50px;
+    color: white;
+}
+.caja1 .enlace1 {background-color: red;}
+.caja1 .enlace2 {background-color: green;}
+.caja1 .enlace3 {background-color: blue;}
+.c2 {
+    width: 100px;
+    height: 50px;
+    color: white;
+}
+.caja2 .enlace1 {background-color: red;}
+.caja2 .enlace2 {background-color: green;}
+.caja2 .enlace3 {background-color: blue;}
+.c3 {
+    width: 100px;
+    height: 50px;
+    color: white;
+    text-decoration: none;
+}
+.c3:hover {
+    font-weight: bold;
+    color:blue;
+}
