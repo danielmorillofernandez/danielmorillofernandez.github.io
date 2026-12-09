@@ -1,0 +1,24 @@
+div {
+    width: 200px;
+    height: 200px;
+    background-image: url("../img/Koffing.png");
+    background-size: 50px 50px;
+}
+
+.caja1 {
+    border: 2px solid red;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+
+.caja2 {
+    border: 2px solid blue;
+    background-repeat: repeat-x;
+    background-position: left bottom;
+}
+
+.caja3 {
+    border: 2px solid green;
+    background-repeat: repeat-y;
+    background-position: right top;
+}
